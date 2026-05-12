@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bash | Modern Web Development, AI & Robotics Solutions</title>
+    <meta name="description" content="Bash is a technology company specializing in high-performance web development, AI & Machine Learning, Robotics, and 3D Printing solutions. Transforming ideas into future-ready products.">
+    <meta name="keywords" content="Web Development, AI, Machine Learning, Robotics, 3D Printing, Technology Solutions">
+
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Bash | Tech Solutions for the Future">
+    <meta property="og:description" content="We build modern websites, intelligent AI systems, and advanced robotics.">
+    <meta property="og:image" content="./hero-bg.webp">
+    <meta property="og:url" content="https://bash.tech">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="cursor-follower" id="cursorFollower"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+    <header class="site-header" id="header">
+      <a class="brand" href="#">&lt;/&gt;Bash</a>
+      <nav class="site-nav">
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#webdev">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="scroll-track" id="scrollTrack">
+      <main class="scene" id="scene" aria-label="Interactive workstation scene">
+        <div class="depth-layer"></div>
+
+        <section class="hero-stage" id="heroStage">
+          <div class="hero-image" id="heroImage"></div>
+          <div class="vignette"></div>
+          <div class="screen-focus" id="screenFocus"></div>
+        </section>
+
+        <section class="wallpaper-view" id="wallpaperView" aria-label="Laptop wallpaper fullscreen">
+          <div class="bash-logo" aria-label="</>Bash logo">
+            <span class="bash-icon">&lt;/&gt;</span>
+            <span class="bash-word">Bash</span>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <main class="content" id="top">
+      <section class="section about-section" id="about" aria-label="About us">
+        <h1 class="about-title" data-animate>
+          <span class="reveal-text">ABOUT US</span>
+        </h1>
+        <div class="about-copy">
+          <p data-animate>
+            We are a forward-thinking technology company driven by innovation and creativity. Our mission
+            is to transform ideas into powerful digital and physical solutions that shape the future.
+            With expertise across multiple domains, we specialize in building modern websites and
+            applications that are fast, scalable, and user-focused. Our work extends into Artificial
+            Intelligence and Machine Learning, where we create intelligent systems that solve real-world
+            problems and enhance automation.
+          </p>
+          <p data-animate>
+            Beyond software, we explore the physical side of technology through robotics, designing smart
+            systems that bridge the gap between digital intelligence and real-world interaction. Our
+            capabilities also include 3D designing and 3D printing, allowing us to bring concepts to life
+            with precision and creativity.
+          </p>
+          <p data-animate>
+            We believe in combining technology, design, and innovation to deliver solutions that are not
+            only functional but also impactful. Whether it's a digital product or a physical prototype,
+            we focus on quality, performance, and future-ready solutions.
+          </p>
+        </div>
+      </section>
+
+      <section class="section services-heading-section" aria-label="Our Services">
+        <h2 class="services-heading" data-animate>
+          <span class="reveal-text">OUR SERVICES</span>
+        </h2>
+      </section>
+
+      <section class="webdev-section" id="webdev" aria-label="Web Development">
+        <div class="webdev-left">
+          <h2 class="webdev-title" data-animate>Web Development</h2>
+          <p class="webdev-desc" data-animate>
+            We design and develop modern, responsive, and high-performance websites tailored to your brand.
+            From business sites to advanced web applications, we focus on speed, user experience, and scalability.
+          </p>
+        </div>
+        <div class="webdev-right" data-animate aria-hidden="true">
+          <div class="code-window">
+            <div class="code-window-bar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-window-title">terminal</span>
+            </div>
+            <pre class="code-body" id="codeBody"></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="appdev-section" id="appdev" aria-label="App Development">
+        <div class="appdev-image-container" data-animate>
+          <img src="./app-dev-bg-removed.png" alt="App Development Preview" class="appdev-final-image">
+        </div>
+        <div class="appdev-content">
+          <p class="appdev-desc" data-animate>
+            We build powerful mobile and desktop applications with intuitive interfaces and seamless performance.
+            Our apps are designed to deliver real value and engage users effectively.
+          </p>
+        </div>
+      </section>
+
+      <section class="aiml-section" id="aiml" aria-label="AI & ML">
+        <div class="aiml-content">
+          <div class="aiml-left" data-animate>
+            <div class="ai-visual">
+              <div class="ai-node n1"></div>
+              <div class="ai-node n2"></div>
+              <div class="ai-node n3"></div>
+              <div class="ai-node n4"></div>
+              <div class="ai-node n5"></div>
+              <div class="ai-connection c1"></div>
+              <div class="ai-connection c2"></div>
+              <div class="ai-connection c3"></div>
+              <div class="ai-connection c4"></div>
+            </div>
+          </div>
+          <div class="aiml-right">
+            <h2 class="aiml-title" data-animate>AI & Machine Learning</h2>
+            <p class="aiml-desc" data-animate>
+              We design and deploy intelligent systems that process data, recognize patterns, and make informed decisions.
+              Our AI solutions range from predictive modeling to computer vision, helping businesses automate complexity and unlock new insights.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="robotics-section" id="robotics" aria-label="Robotics">
+        <div class="robotics-content">
+          <div class="robotics-left">
+            <h2 class="robotics-title" data-animate>Robotics</h2>
+            <p class="robotics-desc" data-animate>
+              We bridge the gap between digital intelligence and the physical world through advanced robotics. 
+              Our focus is on designing autonomous systems and smart hardware that can interact with and manipulate 
+              their environment with precision and efficiency.
+            </p>
+          </div>
+          <div class="robotics-right" data-animate>
+            <div id="robotics-canvas-container" class="three-container"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="printing-section" id="printing" aria-label="3D Designing & Printing">
+        <div class="printing-content">
+          <div class="printing-left" data-animate>
+            <div id="printing-canvas-container" class="three-container"></div>
+          </div>
+          <div class="printing-right">
+            <h2 class="printing-title" data-animate>3D Designing & Printing</h2>
+            <p class="printing-desc" data-animate>
+              We bring digital concepts into the physical realm with high-precision 3D modeling and printing. 
+              From rapid prototyping to custom functional parts, we utilize advanced additive manufacturing 
+              techniques to deliver durable and detailed physical solutions.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-label="Contact Us">
+        <h2 class="contact-title" data-animate>GET IN TOUCH</h2>
+        <div class="contact-container">
+          <div class="contact-info" data-animate>
+            <p>Ready to start your next project? We're here to help you bring your ideas to life.</p>
+            <div class="contact-details">
+              <div class="detail-item">
+                <span class="detail-label">Email</span>
+                <span class="detail-value">hello@bash.tech</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Digital Nomad / Earth</span>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" data-animate>
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Email" required />
+            </div>
+            <div class="form-group">
+              <textarea id="message" rows="4" placeholder="Message" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">SEND MESSAGE</button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="main-footer">
+      <div class="footer-grid">
+        <div class="footer-brand" data-animate>
+          <a class="footer-logo" href="#top">&lt;/&gt;Bash</a>
+          <p class="footer-tagline">Transforming ideas into powerful digital and physical solutions that shape the future.</p>
+        </div>
+        
+        <div class="footer-links" data-animate>
+          <div class="link-col">
+            <h3>Services</h3>
+            <ul>
+              <li><a href="#webdev">Web Development</a></li>
+              <li><a href="#appdev">App Development</a></li>
+              <li><a href="#aiml">AI & ML</a></li>
+              <li><a href="#robotics">Robotics</a></li>
+              <li><a href="#printing">3D Printing</a></li>
+            </ul>
+          </div>
+          
+          <div class="link-col">
+            <h3>Connect</h3>
+            <ul>
+              <li><a href="#">LinkedIn</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">GitHub</a></li>
+              <li><a href="#">Instagram</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 &lt;/&gt;Bash. All rights reserved.</p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+    <script type="module" src="./robotics-3d.js"></script>
+    <script type="module" src="./printing-3d.js"></script>
+  </body>
+</html>
